@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-27T12:37:12.089288",
+  "generated_at": "2026-12-03T15:39:25.519944",
   "total_software": 21,
-  "total_files": 4309,
-  "total_size": 1831394200,
+  "total_files": 4296,
+  "total_size": 1811910301,
   "software": {
     "WinMemoryCleaner": {
       "version": "20260515_144655",
@@ -85,7 +85,7 @@
       "last_updated": "2026-06-10T16:55:24.069987"
     },
     "system_good": {
-      "version": "20261127_123710",
+      "version": "20261203_153907",
       "files": [
         {
           "path": "AltSnap.exe",
@@ -166,6 +166,12 @@
           "modified": "2026-08-04T10:40:50.622994"
         },
         {
+          "path": "ffrm.exe",
+          "size": 5135360,
+          "hash": "818a41c2d119b106e17a6c50c54dfb69",
+          "modified": "2026-12-03T15:33:57.489203"
+        },
+        {
           "path": "frpmgr.exe",
           "size": 21856008,
           "hash": "53ed43d2e0ffb6c8291b1209fee4dade",
@@ -197,15 +203,9 @@
         },
         {
           "path": "Lastb_soft_version.txt",
-          "size": 190959,
-          "hash": "89c6b1c336c44cd9fd77d6480285afb1",
-          "modified": "2026-11-26T15:36:47.905506"
-        },
-        {
-          "path": "lx-music-desktop.7z",
-          "size": 100783089,
-          "hash": "e19d47bb00caca7ea1b5e167609e046c",
-          "modified": "2026-10-22T02:09:37.381179"
+          "size": 192681,
+          "hash": "8d6251f6072682f199b48c099792c45f",
+          "modified": "2026-12-03T15:22:22.596366"
         },
         {
           "path": "MediaManage.exe",
@@ -322,12 +322,6 @@
           "modified": "2026-06-15T10:52:01.905377"
         },
         {
-          "path": "UniClipboard.exe",
-          "size": 26771253,
-          "hash": "a0bc572d99af9778125595f1f4a0ed86",
-          "modified": "2026-11-25T15:10:00.716794"
-        },
-        {
           "path": "VirtualDesktopSwitcher.exe",
           "size": 155136,
           "hash": "24cef902e2cc44835b8ab2f937205017",
@@ -346,6 +340,12 @@
           "modified": "2026-08-23T19:54:57.179851"
         },
         {
+          "path": "wbsm.exe",
+          "size": 17077047,
+          "hash": "a1286e9d8d0069f67c679152c722ee75",
+          "modified": "2026-12-03T14:21:48.953573"
+        },
+        {
           "path": "Win11StartAllBack.zip",
           "size": 2083924,
           "hash": "05960805eec2508d8ad847e365ab9c99",
@@ -353,27 +353,9 @@
         },
         {
           "path": "WindInput-Setup.exe",
-          "size": 33633312,
-          "hash": "72f1270d3471be64c24c421d44e06e74",
-          "modified": "2026-11-25T14:59:16.506285"
-        },
-        {
-          "path": "WindowsBatchScriptManager.exe",
-          "size": 16979985,
-          "hash": "bd47411e32aa49e9a7e7ca8d499ac6b2",
-          "modified": "2026-11-27T12:16:10.730252"
-        },
-        {
-          "path": "WindowsBatchScriptManager_api_server.bat",
-          "size": 46,
-          "hash": "82eac843de42080ae0771082182ece58",
-          "modified": "2026-04-29T18:54:25.735609"
-        },
-        {
-          "path": "WindowsBatchScriptManager_api_server.py",
-          "size": 60333,
-          "hash": "cff44303e1b2423848ccf66a9feed487",
-          "modified": "2026-11-26T21:30:04"
+          "size": 36084408,
+          "hash": "18f4d4d1db93441b3c24e0bdbc41faf0",
+          "modified": "2026-12-03T15:25:16.862596"
         },
         {
           "path": "winShowSecondsInSystemClock.reg",
@@ -412,9 +394,9 @@
           "modified": "2026-03-11T14:56:47.731452"
         }
       ],
-      "total_files": 54,
-      "total_size": 843979467,
-      "last_updated": "2026-11-27T12:37:10.837913"
+      "total_files": 51,
+      "total_size": 724049986,
+      "last_updated": "2026-12-03T15:39:07.112793"
     },
     "notepad++": {
       "version": "20261112_191349",
@@ -23991,78 +23973,18 @@
       "last_updated": "2026-07-27T14:44:39.296804"
     },
     "lx-music-desktop": {
-      "version": "20260929_155446",
+      "version": "20261203_153908",
       "files": [
         {
-          "path": "readme.txt",
-          "size": 53,
-          "hash": "603aa50fa20b9f61a274f347614644d0",
-          "modified": "2026-03-10T11:55:10.502547"
-        },
-        {
-          "path": "user_api.json",
-          "size": 233630,
-          "hash": "171e22d1877f42e2828b4c003fdd645d",
-          "modified": "2026-09-10T16:51:11.871409"
-        },
-        {
-          "path": "音源.txt",
-          "size": 981,
-          "hash": "8298b4bebdce9a46de8b8db5ae3de7a2",
-          "modified": "2026-09-28T14:25:26.307660"
-        },
-        {
-          "path": "lxpy\\lx_control.py",
-          "size": 120038,
-          "hash": "1a8ca8917d7324a00e8c554f846cd677",
-          "modified": "2026-09-19T12:06:36.246784"
-        },
-        {
-          "path": "lxpy\\lx_remote_state.json",
-          "size": 99,
-          "hash": "52cfb9d35c2f46381606acc2ede6e64a",
-          "modified": "2026-09-19T12:25:50.271936"
-        },
-        {
-          "path": "lxpy\\lx启动.bat",
-          "size": 877,
-          "hash": "6b2aef9a309c2d0f319fc3262ba5949b",
-          "modified": "2026-09-19T12:07:17.569755"
-        },
-        {
-          "path": "lxpy\\lx启动.sh",
-          "size": 964,
-          "hash": "ed912a4525c7edcf83d22f66899eb130",
-          "modified": "2026-09-19T12:07:09.434920"
-        },
-        {
-          "path": "lxpy\\README.en.md",
-          "size": 22417,
-          "hash": "a1ebaf843643ac2b89be9eaa1d0f4b0e",
-          "modified": "2026-09-23T16:32:37.788327"
-        },
-        {
-          "path": "lxpy\\README.md",
-          "size": 22691,
-          "hash": "4a7ee844da1a3b750a046bbc6559b134",
-          "modified": "2026-09-23T16:32:37.788327"
-        },
-        {
-          "path": "lxpy\\remote-qr.png",
-          "size": 339,
-          "hash": "70512b65e501340cff289f54be288c25",
-          "modified": "2026-09-19T12:25:52.458476"
-        },
-        {
-          "path": "lxpy\\requirements.txt",
-          "size": 14,
-          "hash": "fc9df2f5d17895b49f842ef623b4036c",
-          "modified": "2026-09-17T12:19:00.163604"
+          "path": "BoleMusic.7z",
+          "size": 100838585,
+          "hash": "1feeec0aafb03f6acbbe0ffb9c966c8c",
+          "modified": "2026-12-03T11:52:31.428774"
         }
       ],
-      "total_files": 11,
-      "total_size": 402103,
-      "last_updated": "2026-09-29T15:54:46.011159"
+      "total_files": 1,
+      "total_size": 100838585,
+      "last_updated": "2026-12-03T15:39:08.416029"
     },
     "typora": {
       "version": "20260603_122031",
@@ -26013,18 +25935,18 @@
       "last_updated": "2026-11-25T15:15:04.109709"
     },
     "gh-release-fetch": {
-      "version": "20261127_123712",
+      "version": "20261203_152719",
       "files": [
         {
           "path": "GHReleaseFetch.exe",
-          "size": 22386235,
-          "hash": "f397c2859c61c118a7544b9552dbc455",
-          "modified": "2026-11-27T12:35:28.884263"
+          "size": 22395335,
+          "hash": "72b61625e50c03d2ac1f50399e88df8f",
+          "modified": "2026-12-03T15:14:13.581969"
         }
       ],
       "total_files": 1,
-      "total_size": 22386235,
-      "last_updated": "2026-11-27T12:37:12.089288"
+      "total_size": 22395335,
+      "last_updated": "2026-12-03T15:27:19.301097"
     }
   }
 }
