@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-03T17:19:22.570785",
+  "generated_at": "2026-12-08T18:14:44.593702",
   "total_software": 21,
-  "total_files": 4296,
-  "total_size": 1813082631,
+  "total_files": 4374,
+  "total_size": 1876758251,
   "software": {
     "WinMemoryCleaner": {
       "version": "20260515_144655",
@@ -85,7 +85,7 @@
       "last_updated": "2026-06-10T16:55:24.069987"
     },
     "system_good": {
-      "version": "20261203_171921",
+      "version": "20261208_181443",
       "files": [
         {
           "path": "AltSnap.exe",
@@ -113,9 +113,9 @@
         },
         {
           "path": "copyparty.exe",
-          "size": 13229474,
-          "hash": "6411818f10ab49d9deab78309efe151c",
-          "modified": "2026-11-25T15:04:13.712110"
+          "size": 13232236,
+          "hash": "a878aa8edac7d86c47ba25de295b5925",
+          "modified": "2026-12-08T17:41:51.025558"
         },
         {
           "path": "Create_desktop_shortcuts.bat",
@@ -167,9 +167,9 @@
         },
         {
           "path": "ffrm.exe",
-          "size": 5135360,
-          "hash": "818a41c2d119b106e17a6c50c54dfb69",
-          "modified": "2026-12-03T15:33:57.489203"
+          "size": 5139456,
+          "hash": "35b043e62ce3b10b8e29d74612bf3c3c",
+          "modified": "2026-12-08T17:41:03.876024"
         },
         {
           "path": "frpmgr.exe",
@@ -203,9 +203,9 @@
         },
         {
           "path": "Lastb_soft_version.txt",
-          "size": 192809,
-          "hash": "62a80b495b90002dbdad0a4f976b80dd",
-          "modified": "2026-12-03T17:19:14.753539"
+          "size": 192858,
+          "hash": "016b4961dd8e62b7d6e1bc3b36dde1bc",
+          "modified": "2026-12-03T17:22:02.862908"
         },
         {
           "path": "MediaManage.exe",
@@ -275,9 +275,9 @@
         },
         {
           "path": "RevokeMsgPatcher.zip",
-          "size": 386582,
-          "hash": "2ec0c8ebf3156d643e87e8ed5542c984",
-          "modified": "2025-08-29T11:09:30.780265"
+          "size": 49194,
+          "hash": "af1627e967d9233fc651139f83e69e52",
+          "modified": "2026-12-07T14:06:48.086660"
         },
         {
           "path": "rime-ice.7z",
@@ -320,6 +320,12 @@
           "size": 17803582,
           "hash": "08a56d883f50d23280f37026a4d09da0",
           "modified": "2026-06-15T10:52:01.905377"
+        },
+        {
+          "path": "uniclipboard.exe",
+          "size": 63080700,
+          "hash": "4cd6dae51732561509e41ed5c857d75c",
+          "modified": "2026-12-08T10:21:15.785167"
         },
         {
           "path": "VirtualDesktopSwitcher.exe",
@@ -383,20 +389,20 @@
         },
         {
           "path": "Zen.exe",
-          "size": 24373048,
-          "hash": "57dfc4852ba497c112e50df9cb2ee020",
-          "modified": "2026-11-02T20:51:30"
+          "size": 24772408,
+          "hash": "070eb4254581fde47d05d8d470c0ccbf",
+          "modified": "2026-12-02T20:45:04"
         },
         {
-          "path": "微软常用运行库合集.zip",
-          "size": 47657391,
-          "hash": "6a26f165d725cffcd9de09817246bf99",
-          "modified": "2026-12-03T17:18:36.466717"
+          "path": "微软常用运行库合集.exe",
+          "size": 47908733,
+          "hash": "7a00107d8ffaadfdaeb2bd6394cbbd8b",
+          "modified": "2026-12-03T17:21:27.601370"
         }
       ],
-      "total_files": 51,
-      "total_size": 725222316,
-      "last_updated": "2026-12-03T17:19:21.531814"
+      "total_files": 52,
+      "total_size": 788623237,
+      "last_updated": "2026-12-08T18:14:43.331925"
     },
     "notepad++": {
       "version": "20261112_191349",
@@ -8999,7 +9005,7 @@
       "last_updated": "2026-11-12T19:13:49.956943"
     },
     "notepad--": {
-      "version": "20261106_151550",
+      "version": "20261208_181443",
       "files": [
         {
           "path": "D3Dcompiler_47.dll",
@@ -9039,9 +9045,9 @@
         },
         {
           "path": "Notepad--.exe",
-          "size": 4802560,
-          "hash": "19541cee6f176e8ca7cb4298f307e82d",
-          "modified": "2026-10-26T10:48:11.636857"
+          "size": 4880384,
+          "hash": "c613cd65a25945069854f7f23d6d0c9d",
+          "modified": "2026-11-18T12:09:19.487744"
         },
         {
           "path": "opengl32sw.dll",
@@ -9052,8 +9058,8 @@
         {
           "path": "qmyedit_qt5.dll",
           "size": 2678272,
-          "hash": "993262d7a41dc2090268ae961d79b22e",
-          "modified": "2026-10-21T13:14:31.344952"
+          "hash": "4a4fac1f3c3888443cedf2a80ab6c9e9",
+          "modified": "2026-11-18T12:07:38.491719"
         },
         {
           "path": "Qt5Core.dll",
@@ -9185,37 +9191,37 @@
           "path": "platforms\\winuuid.exe",
           "size": 13824,
           "hash": "842bfbd431ff386d698ffdc48ce31be0",
-          "modified": "2026-07-24T09:50:31.299082"
+          "modified": "2026-07-24T09:50:30"
         },
         {
           "path": "plugin\\filesearch.dll",
           "size": 142848,
-          "hash": "9631d42e61d53ec0abbc59f3f7f5bf07",
-          "modified": "2026-10-21T13:20:53.581421"
+          "hash": "a446a6e10ef7e18056c8fffd73486f67",
+          "modified": "2026-11-18T12:09:43.279497"
         },
         {
           "path": "plugin\\jstoolndd.dll",
           "size": 121344,
-          "hash": "553e6f4c602c2bfc53af292778ed0c88",
-          "modified": "2026-10-21T13:20:55.289575"
+          "hash": "9e2fc08d983ba4636be6035ab2957730",
+          "modified": "2026-11-18T12:09:46.550255"
         },
         {
           "path": "plugin\\luascript.dll",
-          "size": 345088,
-          "hash": "bb587a628eb4203c42b3e8419bac8c98",
-          "modified": "2026-10-21T13:20:56.271895"
+          "size": 349184,
+          "hash": "35ecee32adaae8bd33d875adf6a2e95b",
+          "modified": "2026-11-18T12:09:47.848665"
         },
         {
           "path": "plugin\\ndd-json-viewer.dll",
           "size": 459264,
-          "hash": "ef88d9d6a1f29d547af063a3f6e369f0",
-          "modified": "2026-10-21T13:20:54.792014"
+          "hash": "0964ac298dee2e24a57c52b75b1ba35e",
+          "modified": "2026-11-18T12:09:44.773237"
         },
         {
           "path": "plugin\\ndd108tool.dll",
           "size": 501248,
-          "hash": "166a404f74e9d3903b51dd2e02650c1c",
-          "modified": "2026-10-21T13:20:56.848678"
+          "hash": "4d4a3bf5567ca54b1e0fbf24514e1344",
+          "modified": "2026-11-18T12:09:48.182438"
         },
         {
           "path": "plugin\\pluginlist.json",
@@ -9262,14 +9268,26 @@
         {
           "path": "plugin\\xmltoolndd.dll",
           "size": 152064,
-          "hash": "8235f97ac604da8ad956806f42744796",
-          "modified": "2026-10-21T13:20:55.378576"
+          "hash": "8a97602338ad8c8d9cbf9a0b09a88ff9",
+          "modified": "2026-11-18T12:09:46.832254"
         },
         {
           "path": "plugin\\lua-scripts\\cppcommenttool.lua",
           "size": 4503,
           "hash": "0b9a607006482c571e78a1b5bdda9edf",
           "modified": "2026-09-03T18:15:35.753225"
+        },
+        {
+          "path": "plugin\\lua-scripts\\filter-lines.lua",
+          "size": 4851,
+          "hash": "2a56607b4b7414c0c0d44729a735f263",
+          "modified": "2026-11-05T13:28:16.699387"
+        },
+        {
+          "path": "plugin\\lua-scripts\\format_cpp.lua",
+          "size": 12395,
+          "hash": "febef44a607823586ca2991665355d64",
+          "modified": "2026-10-29T12:34:36.563666"
         },
         {
           "path": "plugin\\lua-scripts\\lua-text-tools.lua",
@@ -9580,8 +9598,14 @@
         {
           "path": "themes\\Bespin\\AllGlobal.ini",
           "size": 3583,
-          "hash": "2c3c6aa9c571e0d08b3a01ba2339b49e",
-          "modified": "2024-02-26T12:26:44"
+          "hash": "5a11719c8bf15a5832fa78d33231205a",
+          "modified": "2026-11-02T11:47:08.422214"
+        },
+        {
+          "path": "themes\\Bespin\\apdl.ini",
+          "size": 1731,
+          "hash": "38a8d07e3aab80b56fa136a99280787c",
+          "modified": "2026-11-04T15:20:30.741677"
         },
         {
           "path": "themes\\Bespin\\asm.ini",
@@ -9620,6 +9644,12 @@
           "modified": "2023-01-19T17:23:56"
         },
         {
+          "path": "themes\\Bespin\\coffeescript.ini",
+          "size": 4086,
+          "hash": "424e31e6da1fb9cc0b5e522260c860c1",
+          "modified": "2026-11-04T15:20:30.742673"
+        },
+        {
           "path": "themes\\Bespin\\cpp.ini",
           "size": 2455,
           "hash": "e54409728b31d402634bc79937944dc8",
@@ -9644,6 +9674,18 @@
           "modified": "2023-01-19T17:23:56"
         },
         {
+          "path": "themes\\Bespin\\edifact.ini",
+          "size": 1351,
+          "hash": "67376be5e867582b3f71337b444d09ce",
+          "modified": "2026-11-04T15:41:47.432397"
+        },
+        {
+          "path": "themes\\Bespin\\flash.ini",
+          "size": 2455,
+          "hash": "e54409728b31d402634bc79937944dc8",
+          "modified": "2026-11-04T15:33:10.943168"
+        },
+        {
           "path": "themes\\Bespin\\fortran.ini",
           "size": 2173,
           "hash": "5d4c61fcaf03079b78f1e2c9fe6dfe4f",
@@ -9656,10 +9698,28 @@
           "modified": "2023-01-19T17:23:56"
         },
         {
+          "path": "themes\\Bespin\\gcode.ini",
+          "size": 1397,
+          "hash": "bce8d8f533e47d0d0c1421043d452fee",
+          "modified": "2026-11-04T15:20:30.742673"
+        },
+        {
           "path": "themes\\Bespin\\html.ini",
           "size": 1859,
           "hash": "22baeba231e111aa457a730172e86c1e",
           "modified": "2023-01-19T17:23:56"
+        },
+        {
+          "path": "themes\\Bespin\\idl.ini",
+          "size": 7316,
+          "hash": "ae1c06c4b64750694779c7aadcf26e03",
+          "modified": "2026-11-04T15:20:30.743675"
+        },
+        {
+          "path": "themes\\Bespin\\ihex.ini",
+          "size": 2453,
+          "hash": "e428c17f512a5478fd6139eea94008ca",
+          "modified": "2026-11-04T15:20:30.743675"
         },
         {
           "path": "themes\\Bespin\\ini.ini",
@@ -9678,6 +9738,12 @@
           "size": 1855,
           "hash": "2de5d5f4597f8f0f947adf32a7c16ba9",
           "modified": "2023-01-19T17:23:56"
+        },
+        {
+          "path": "themes\\Bespin\\lisp.ini",
+          "size": 1609,
+          "hash": "8b81ebb58c89cd52ee887d10765d54cd",
+          "modified": "2026-11-04T15:20:30.743675"
         },
         {
           "path": "themes\\Bespin\\log.ini",
@@ -9722,6 +9788,12 @@
           "modified": "2023-01-19T17:23:56"
         },
         {
+          "path": "themes\\Bespin\\octave.ini",
+          "size": 1269,
+          "hash": "9e7ee643c1600afdf9faadb53a1213b4",
+          "modified": "2026-11-04T15:41:47.443409"
+        },
+        {
           "path": "themes\\Bespin\\pascal.ini",
           "size": 1581,
           "hash": "2824677255d6067f34dd9380f75e4757",
@@ -9738,6 +9810,30 @@
           "size": 1805,
           "hash": "bfe0fde04e7963f73e555213170523d7",
           "modified": "2023-01-19T17:23:56"
+        },
+        {
+          "path": "themes\\Bespin\\po.ini",
+          "size": 1852,
+          "hash": "e41a66a2221911b6fc376ae1e504390d",
+          "modified": "2026-11-04T15:41:47.432397"
+        },
+        {
+          "path": "themes\\Bespin\\postscript.ini",
+          "size": 2517,
+          "hash": "d66909ae97a6a7984bde909daa5026a4",
+          "modified": "2026-11-04T15:41:47.432397"
+        },
+        {
+          "path": "themes\\Bespin\\pov.ini",
+          "size": 2162,
+          "hash": "7c665fa2356c485d1d9b95db08908147",
+          "modified": "2026-11-04T15:41:47.432397"
+        },
+        {
+          "path": "themes\\Bespin\\powershell.ini",
+          "size": 2664,
+          "hash": "786ac579eb8e3fa05bf3582e0783d89d",
+          "modified": "2026-11-04T15:20:30.743675"
         },
         {
           "path": "themes\\Bespin\\props.ini",
@@ -9776,6 +9872,12 @@
           "modified": "2025-06-27T10:30:10"
         },
         {
+          "path": "themes\\Bespin\\spice.ini",
+          "size": 1271,
+          "hash": "62660364f7927099a98ca0282ea3ae02",
+          "modified": "2026-11-04T15:20:30.744674"
+        },
+        {
           "path": "themes\\Bespin\\sql.ini",
           "size": 1559,
           "hash": "7078afacec389b56215167ab5082f029",
@@ -9786,6 +9888,12 @@
           "size": 2165,
           "hash": "d9cd385779c6cfe94f7d7ee0608c55f6",
           "modified": "2023-01-19T17:23:56"
+        },
+        {
+          "path": "themes\\Bespin\\tex.ini",
+          "size": 974,
+          "hash": "75105abe2e9bc939125b2752242013fb",
+          "modified": "2026-11-04T15:20:30.744674"
         },
         {
           "path": "themes\\Bespin\\txt.ini",
@@ -9826,8 +9934,14 @@
         {
           "path": "themes\\Black board\\AllGlobal.ini",
           "size": 3583,
-          "hash": "6ea3b5211aae44ca0b345c179e9067fd",
-          "modified": "2025-05-16T17:04:56"
+          "hash": "f8a02b5ea8fe4c9cc172b55f6f8d02e9",
+          "modified": "2026-11-02T11:47:08.711349"
+        },
+        {
+          "path": "themes\\Black board\\apdl.ini",
+          "size": 1731,
+          "hash": "b3b85920cadff405e743a6f92c58a048",
+          "modified": "2026-11-04T15:20:30.744674"
         },
         {
           "path": "themes\\Black board\\asm.ini",
@@ -9866,6 +9980,12 @@
           "modified": "2023-01-19T17:23:56"
         },
         {
+          "path": "themes\\Black board\\coffeescript.ini",
+          "size": 4086,
+          "hash": "674677050416a6e74aad469f78bdc251",
+          "modified": "2026-11-04T15:20:30.745676"
+        },
+        {
           "path": "themes\\Black board\\cpp.ini",
           "size": 2453,
           "hash": "1381d3c862373c18da64bb10b5e0e169",
@@ -9890,6 +10010,18 @@
           "modified": "2023-01-19T17:23:56"
         },
         {
+          "path": "themes\\Black board\\edifact.ini",
+          "size": 1351,
+          "hash": "0945b26a5d801dc1be457cfba8350899",
+          "modified": "2026-11-04T15:41:47.444398"
+        },
+        {
+          "path": "themes\\Black board\\flash.ini",
+          "size": 2453,
+          "hash": "1381d3c862373c18da64bb10b5e0e169",
+          "modified": "2026-11-04T15:33:10.944168"
+        },
+        {
           "path": "themes\\Black board\\fortran.ini",
           "size": 2173,
           "hash": "40cc96e3f31789a5ca3a906d09497bcc",
@@ -9902,10 +10034,28 @@
           "modified": "2023-01-19T17:23:56"
         },
         {
+          "path": "themes\\Black board\\gcode.ini",
+          "size": 1397,
+          "hash": "e5f6b809ebe60dcbaf1ae652fb86789b",
+          "modified": "2026-11-04T15:20:30.745676"
+        },
+        {
           "path": "themes\\Black board\\html.ini",
           "size": 1859,
           "hash": "a6da4777d50f994352dc2ef2bbd02c41",
           "modified": "2023-01-19T17:23:56"
+        },
+        {
+          "path": "themes\\Black board\\idl.ini",
+          "size": 7316,
+          "hash": "791ca1bb5210922e52903b96e8301245",
+          "modified": "2026-11-04T15:20:30.745676"
+        },
+        {
+          "path": "themes\\Black board\\ihex.ini",
+          "size": 2453,
+          "hash": "dd8520baa1dc0615243244e3e998b0a3",
+          "modified": "2026-11-04T15:20:30.746675"
         },
         {
           "path": "themes\\Black board\\ini.ini",
@@ -9924,6 +10074,12 @@
           "size": 1855,
           "hash": "54024ed7cb77293207156b1d3fd07bae",
           "modified": "2023-01-19T17:23:56"
+        },
+        {
+          "path": "themes\\Black board\\lisp.ini",
+          "size": 1609,
+          "hash": "b0f63e58f52bf6e5427ca963269a53f9",
+          "modified": "2026-11-04T15:20:30.746675"
         },
         {
           "path": "themes\\Black board\\log.ini",
@@ -9968,6 +10124,12 @@
           "modified": "2023-01-19T17:23:56"
         },
         {
+          "path": "themes\\Black board\\octave.ini",
+          "size": 1269,
+          "hash": "3ff54a2101d81c2b443a3b3930445073",
+          "modified": "2026-11-04T15:41:47.454269"
+        },
+        {
           "path": "themes\\Black board\\pascal.ini",
           "size": 1581,
           "hash": "f101b4a53d9cb5c41e0f51b72af4c585",
@@ -9984,6 +10146,30 @@
           "size": 1679,
           "hash": "6b8036966409fad4178f18a193e2c841",
           "modified": "2023-01-19T17:23:56"
+        },
+        {
+          "path": "themes\\Black board\\po.ini",
+          "size": 1852,
+          "hash": "ccbedb5662b2cbcb42540c32c3de35a5",
+          "modified": "2026-11-04T15:41:47.443409"
+        },
+        {
+          "path": "themes\\Black board\\postscript.ini",
+          "size": 2517,
+          "hash": "02b87e02c47cc9f8732b86bd4d2866ed",
+          "modified": "2026-11-04T15:41:47.443409"
+        },
+        {
+          "path": "themes\\Black board\\pov.ini",
+          "size": 2162,
+          "hash": "24a7ab3bd09e99f070eb39f2073ab0c3",
+          "modified": "2026-11-04T15:41:47.444398"
+        },
+        {
+          "path": "themes\\Black board\\powershell.ini",
+          "size": 2664,
+          "hash": "dfc60d782832b5f282ed81af4e8834ff",
+          "modified": "2026-11-04T15:20:30.746675"
         },
         {
           "path": "themes\\Black board\\props.ini",
@@ -10022,6 +10208,12 @@
           "modified": "2025-06-27T10:37:12"
         },
         {
+          "path": "themes\\Black board\\spice.ini",
+          "size": 1271,
+          "hash": "12c4fbb397c7825cf570260223a01931",
+          "modified": "2026-11-04T15:20:30.747675"
+        },
+        {
           "path": "themes\\Black board\\sql.ini",
           "size": 1559,
           "hash": "9b5ab0750c90e1ff6f37b70a2c37e0ef",
@@ -10032,6 +10224,12 @@
           "size": 2165,
           "hash": "a78b4aa625bbb95634a7552e96e73762",
           "modified": "2023-01-19T17:23:56"
+        },
+        {
+          "path": "themes\\Black board\\tex.ini",
+          "size": 974,
+          "hash": "d4d821398980d2385d21655b10d54ebb",
+          "modified": "2026-11-04T15:20:30.747675"
         },
         {
           "path": "themes\\Black board\\txt.ini",
@@ -10840,8 +11038,14 @@
         {
           "path": "themes\\Deep Black\\AllGlobal.ini",
           "size": 3585,
-          "hash": "47c1f48656d025719f8a2e6253f75e6c",
-          "modified": "2026-08-04T13:38:56"
+          "hash": "3f3b37a7d9fe84c7397dcbb0bd44c6dc",
+          "modified": "2026-11-02T11:47:09.896489"
+        },
+        {
+          "path": "themes\\Deep Black\\apdl.ini",
+          "size": 1731,
+          "hash": "e802dbc0a8f6f916b08c4b5173ed1070",
+          "modified": "2026-11-04T15:20:30.747675"
         },
         {
           "path": "themes\\Deep Black\\asm.ini",
@@ -10880,6 +11084,12 @@
           "modified": "2026-08-04T13:35:30"
         },
         {
+          "path": "themes\\Deep Black\\coffeescript.ini",
+          "size": 4086,
+          "hash": "7a0f20f899d18c2f6ed5deb050fd336c",
+          "modified": "2026-11-04T15:20:30.747675"
+        },
+        {
           "path": "themes\\Deep Black\\cpp.ini",
           "size": 2455,
           "hash": "0dd0b000322be33697095cc542627806",
@@ -10904,6 +11114,18 @@
           "modified": "2026-08-04T13:35:30"
         },
         {
+          "path": "themes\\Deep Black\\edifact.ini",
+          "size": 1351,
+          "hash": "a6bb847ec25487dc21fd79aaca8c8dfd",
+          "modified": "2026-11-04T15:41:47.455270"
+        },
+        {
+          "path": "themes\\Deep Black\\flash.ini",
+          "size": 2455,
+          "hash": "0dd0b000322be33697095cc542627806",
+          "modified": "2026-11-04T15:33:10.945170"
+        },
+        {
           "path": "themes\\Deep Black\\fortran.ini",
           "size": 2175,
           "hash": "26299840bc1f323fb5f16a644c1466d2",
@@ -10916,10 +11138,28 @@
           "modified": "2026-08-04T13:35:30"
         },
         {
+          "path": "themes\\Deep Black\\gcode.ini",
+          "size": 1397,
+          "hash": "9d84f869c4599d66f94c48b2a58a5beb",
+          "modified": "2026-11-04T15:20:30.748675"
+        },
+        {
           "path": "themes\\Deep Black\\html.ini",
           "size": 1861,
           "hash": "484a299883fe5bef669cbe39e2228e80",
           "modified": "2026-08-04T13:35:30"
+        },
+        {
+          "path": "themes\\Deep Black\\idl.ini",
+          "size": 7316,
+          "hash": "80345a9d3a8d41927597a9371cca9112",
+          "modified": "2026-11-04T15:20:30.748675"
+        },
+        {
+          "path": "themes\\Deep Black\\ihex.ini",
+          "size": 2453,
+          "hash": "140ba1d8d108f1e8e5ed9e3ff9a2d85a",
+          "modified": "2026-11-04T15:20:30.748675"
         },
         {
           "path": "themes\\Deep Black\\ini.ini",
@@ -10938,6 +11178,12 @@
           "size": 1857,
           "hash": "2edf7be6535c5feae3c1b60832edc754",
           "modified": "2026-08-04T13:35:30"
+        },
+        {
+          "path": "themes\\Deep Black\\lisp.ini",
+          "size": 1609,
+          "hash": "8c03d14d955b8b3174168baab86da00a",
+          "modified": "2026-11-04T15:20:30.749676"
         },
         {
           "path": "themes\\Deep Black\\log.ini",
@@ -10982,6 +11228,12 @@
           "modified": "2026-08-04T13:35:30"
         },
         {
+          "path": "themes\\Deep Black\\octave.ini",
+          "size": 1270,
+          "hash": "6b8e9a611a54f98b88343463f91fe060",
+          "modified": "2026-11-04T15:41:47.458269"
+        },
+        {
           "path": "themes\\Deep Black\\pascal.ini",
           "size": 1583,
           "hash": "272bb08c27b261d74d1297a872b4274b",
@@ -10998,6 +11250,30 @@
           "size": 1811,
           "hash": "750e00d5150b2325c3249a6b39c13d51",
           "modified": "2026-08-04T13:35:30"
+        },
+        {
+          "path": "themes\\Deep Black\\po.ini",
+          "size": 1852,
+          "hash": "ca0e2ba54fa99e563443e0cd5916b6c1",
+          "modified": "2026-11-04T15:41:47.454269"
+        },
+        {
+          "path": "themes\\Deep Black\\postscript.ini",
+          "size": 2517,
+          "hash": "4afbb64a95b239f46bd4640f0a8b8a43",
+          "modified": "2026-11-04T15:41:47.454269"
+        },
+        {
+          "path": "themes\\Deep Black\\pov.ini",
+          "size": 2162,
+          "hash": "9961cff32f99ddc40ed25a20fdeb4b5e",
+          "modified": "2026-11-04T15:41:47.455270"
+        },
+        {
+          "path": "themes\\Deep Black\\powershell.ini",
+          "size": 2664,
+          "hash": "63a752f8fc355bbd027bb035584162e8",
+          "modified": "2026-11-04T15:20:30.749676"
         },
         {
           "path": "themes\\Deep Black\\props.ini",
@@ -11036,6 +11312,12 @@
           "modified": "2026-08-04T13:35:30"
         },
         {
+          "path": "themes\\Deep Black\\spice.ini",
+          "size": 1271,
+          "hash": "e27886e773f195f7fba9347afc3de6bd",
+          "modified": "2026-11-04T15:20:30.749676"
+        },
+        {
           "path": "themes\\Deep Black\\sql.ini",
           "size": 1561,
           "hash": "4429d612bbf5618c14f351489001985e",
@@ -11046,6 +11328,12 @@
           "size": 2167,
           "hash": "5d1f2d5b1b622247235c76f7673f0c6b",
           "modified": "2026-08-04T13:35:30"
+        },
+        {
+          "path": "themes\\Deep Black\\tex.ini",
+          "size": 974,
+          "hash": "920dcd9eac5f1c2604de8dbad6691a7b",
+          "modified": "2026-11-04T15:20:30.750676"
         },
         {
           "path": "themes\\Deep Black\\txt.ini",
@@ -11338,8 +11626,14 @@
         {
           "path": "themes\\Monokai\\AllGlobal.ini",
           "size": 3585,
-          "hash": "d415925226dd320fc0aea24d6a1db003",
-          "modified": "2025-05-16T17:08:02"
+          "hash": "92bd679cde74eb293e6152297a87099e",
+          "modified": "2026-11-02T11:47:08.992350"
+        },
+        {
+          "path": "themes\\Monokai\\apdl.ini",
+          "size": 1731,
+          "hash": "86ab6f59befeb2f14ffa43018e36c2e6",
+          "modified": "2026-11-04T15:20:30.750676"
         },
         {
           "path": "themes\\Monokai\\asm.ini",
@@ -11378,6 +11672,12 @@
           "modified": "2023-01-19T17:23:56"
         },
         {
+          "path": "themes\\Monokai\\coffeescript.ini",
+          "size": 4086,
+          "hash": "e2451d4d998902bc072308bbf1f6f732",
+          "modified": "2026-11-04T15:20:30.750676"
+        },
+        {
           "path": "themes\\Monokai\\cpp.ini",
           "size": 2453,
           "hash": "b6061de937df46479a219434b3757801",
@@ -11402,6 +11702,18 @@
           "modified": "2023-01-19T17:23:56"
         },
         {
+          "path": "themes\\Monokai\\edifact.ini",
+          "size": 1351,
+          "hash": "fda0a7969617e9ba68f869f8a253e322",
+          "modified": "2026-11-04T15:41:47.459272"
+        },
+        {
+          "path": "themes\\Monokai\\flash.ini",
+          "size": 2453,
+          "hash": "b6061de937df46479a219434b3757801",
+          "modified": "2026-11-04T15:33:10.946167"
+        },
+        {
           "path": "themes\\Monokai\\fortran.ini",
           "size": 2173,
           "hash": "a8bf217eaaa1bb1bebf19f889681e20f",
@@ -11414,10 +11726,28 @@
           "modified": "2023-01-19T17:23:56"
         },
         {
+          "path": "themes\\Monokai\\gcode.ini",
+          "size": 1397,
+          "hash": "714be398a94188884705d095283c3296",
+          "modified": "2026-11-04T15:20:30.751674"
+        },
+        {
           "path": "themes\\Monokai\\html.ini",
           "size": 1859,
           "hash": "e3c401567a7404dab95a9591a2c67819",
           "modified": "2023-01-19T17:23:56"
+        },
+        {
+          "path": "themes\\Monokai\\idl.ini",
+          "size": 7316,
+          "hash": "54b8b1f394c69cd2ebecbe0960717e7c",
+          "modified": "2026-11-04T15:20:30.751674"
+        },
+        {
+          "path": "themes\\Monokai\\ihex.ini",
+          "size": 2453,
+          "hash": "685f61cd434e87fb0b16d76b5aa25cec",
+          "modified": "2026-11-04T15:20:30.751674"
         },
         {
           "path": "themes\\Monokai\\ini.ini",
@@ -11436,6 +11766,12 @@
           "size": 1855,
           "hash": "be5bf62f6bff4e426e35653e7c85fa1a",
           "modified": "2023-01-19T17:23:56"
+        },
+        {
+          "path": "themes\\Monokai\\lisp.ini",
+          "size": 1609,
+          "hash": "e5f9c0d57520990b460fbb946e37c6a1",
+          "modified": "2026-11-04T15:20:30.752675"
         },
         {
           "path": "themes\\Monokai\\log.ini",
@@ -11480,6 +11816,12 @@
           "modified": "2023-01-19T17:23:56"
         },
         {
+          "path": "themes\\Monokai\\octave.ini",
+          "size": 1269,
+          "hash": "d933d71adb22f929f24c35c77c23aa3e",
+          "modified": "2026-11-04T15:41:47.466286"
+        },
+        {
           "path": "themes\\Monokai\\pascal.ini",
           "size": 1581,
           "hash": "9d201b34d9bafc3a4cf7cbab6c1ef805",
@@ -11496,6 +11838,30 @@
           "size": 1679,
           "hash": "65575379c583b62e94c40d157b2d5688",
           "modified": "2023-01-19T17:23:56"
+        },
+        {
+          "path": "themes\\Monokai\\po.ini",
+          "size": 1852,
+          "hash": "8f6ca562a94574efe5a4892b2b9088b2",
+          "modified": "2026-11-04T15:41:47.458269"
+        },
+        {
+          "path": "themes\\Monokai\\postscript.ini",
+          "size": 2517,
+          "hash": "c39779898d8362f08f8d8e4fd0897467",
+          "modified": "2026-11-04T15:41:47.459272"
+        },
+        {
+          "path": "themes\\Monokai\\pov.ini",
+          "size": 2162,
+          "hash": "c807bb7906d95acd0b3abf8167ee1f15",
+          "modified": "2026-11-04T15:41:47.459272"
+        },
+        {
+          "path": "themes\\Monokai\\powershell.ini",
+          "size": 2664,
+          "hash": "5c31bfa1412f3a11183e5f6e4f96eeba",
+          "modified": "2026-11-04T15:20:30.752675"
         },
         {
           "path": "themes\\Monokai\\props.ini",
@@ -11534,6 +11900,12 @@
           "modified": "2025-06-27T10:44:24"
         },
         {
+          "path": "themes\\Monokai\\spice.ini",
+          "size": 1271,
+          "hash": "66cdbbd26dbd6bd4e3ce87d10776f4ee",
+          "modified": "2026-11-04T15:20:30.752675"
+        },
+        {
           "path": "themes\\Monokai\\sql.ini",
           "size": 1559,
           "hash": "5e6d4383ba05885fd7336858d60db2e5",
@@ -11544,6 +11916,12 @@
           "size": 2165,
           "hash": "17e23eeba84155ab71aae16884e69a63",
           "modified": "2023-01-19T17:23:56"
+        },
+        {
+          "path": "themes\\Monokai\\tex.ini",
+          "size": 974,
+          "hash": "fb75dce51bd1c7470c01e870068b0e22",
+          "modified": "2026-11-04T15:20:30.753675"
         },
         {
           "path": "themes\\Monokai\\txt.ini",
@@ -11584,8 +11962,14 @@
         {
           "path": "themes\\One Dark\\AllGlobal.ini",
           "size": 3585,
-          "hash": "ec7cd4cfa1c5d84b8431674d17b69f55",
-          "modified": "2026-08-04T14:27:28"
+          "hash": "9872d5903fbb627c76d30b5b53f05658",
+          "modified": "2026-11-02T11:47:09.260908"
+        },
+        {
+          "path": "themes\\One Dark\\apdl.ini",
+          "size": 1731,
+          "hash": "41b0d6ecf35b6e1a4aad922eff447404",
+          "modified": "2026-11-04T15:20:30.753675"
         },
         {
           "path": "themes\\One Dark\\asm.ini",
@@ -11624,6 +12008,12 @@
           "modified": "2026-08-04T14:23:18"
         },
         {
+          "path": "themes\\One Dark\\coffeescript.ini",
+          "size": 4086,
+          "hash": "accf00a194761f1d5177ccd547353f1a",
+          "modified": "2026-11-04T15:20:30.753675"
+        },
+        {
           "path": "themes\\One Dark\\cpp.ini",
           "size": 2455,
           "hash": "69c46b85a746a9ab59510ef2d41e8173",
@@ -11648,6 +12038,18 @@
           "modified": "2026-08-04T14:23:18"
         },
         {
+          "path": "themes\\One Dark\\edifact.ini",
+          "size": 1351,
+          "hash": "f5300d3d28ebdd0e8f123a40d90d57f8",
+          "modified": "2026-11-04T15:41:47.467288"
+        },
+        {
+          "path": "themes\\One Dark\\flash.ini",
+          "size": 2455,
+          "hash": "69c46b85a746a9ab59510ef2d41e8173",
+          "modified": "2026-11-04T15:33:10.947167"
+        },
+        {
           "path": "themes\\One Dark\\fortran.ini",
           "size": 2175,
           "hash": "02a4964917835885cf271e61ebeb858c",
@@ -11660,10 +12062,28 @@
           "modified": "2026-08-04T14:23:18"
         },
         {
+          "path": "themes\\One Dark\\gcode.ini",
+          "size": 1397,
+          "hash": "7d49d09e093925a5421aeb9ecd3a5f23",
+          "modified": "2026-11-04T15:20:30.753675"
+        },
+        {
           "path": "themes\\One Dark\\html.ini",
           "size": 1861,
           "hash": "91151442575ba1ec8cb8f29042a090d9",
           "modified": "2026-08-04T14:23:18"
+        },
+        {
+          "path": "themes\\One Dark\\idl.ini",
+          "size": 7316,
+          "hash": "171302fbb40d7b375fb83a0e1757f5cd",
+          "modified": "2026-11-04T15:20:30.754674"
+        },
+        {
+          "path": "themes\\One Dark\\ihex.ini",
+          "size": 2453,
+          "hash": "878631edc1904bfffef6c697ce5a9706",
+          "modified": "2026-11-04T15:20:30.754674"
         },
         {
           "path": "themes\\One Dark\\ini.ini",
@@ -11682,6 +12102,12 @@
           "size": 1857,
           "hash": "eedfa6d026af005f3df85ecebdcabe83",
           "modified": "2026-08-04T14:23:18"
+        },
+        {
+          "path": "themes\\One Dark\\lisp.ini",
+          "size": 1609,
+          "hash": "909e4aa12230d7d58e0c517699ba14c8",
+          "modified": "2026-11-04T15:20:30.754674"
         },
         {
           "path": "themes\\One Dark\\log.ini",
@@ -11726,6 +12152,12 @@
           "modified": "2026-08-04T14:23:18"
         },
         {
+          "path": "themes\\One Dark\\octave.ini",
+          "size": 1270,
+          "hash": "367624302c8532672b444d864fcb2b1d",
+          "modified": "2026-11-04T15:41:47.470348"
+        },
+        {
           "path": "themes\\One Dark\\pascal.ini",
           "size": 1579,
           "hash": "2188a1b25d1cd0d375ba0aa0d63b4e10",
@@ -11742,6 +12174,30 @@
           "size": 1681,
           "hash": "37be60a2df6bf9aafbfd936b2243b1a2",
           "modified": "2026-08-04T14:23:18"
+        },
+        {
+          "path": "themes\\One Dark\\po.ini",
+          "size": 1852,
+          "hash": "4edd4fee861e6f97b31cc4f6c4a1dde4",
+          "modified": "2026-11-04T15:41:47.466286"
+        },
+        {
+          "path": "themes\\One Dark\\postscript.ini",
+          "size": 2517,
+          "hash": "3ace32070b07c840de06f7871cf036f5",
+          "modified": "2026-11-04T15:41:47.467288"
+        },
+        {
+          "path": "themes\\One Dark\\pov.ini",
+          "size": 2162,
+          "hash": "6ba232003c83a059f84bf765314a864c",
+          "modified": "2026-11-04T15:41:47.467288"
+        },
+        {
+          "path": "themes\\One Dark\\powershell.ini",
+          "size": 2664,
+          "hash": "051a16b8ed5f7a0386e22524e6abb4a5",
+          "modified": "2026-11-04T15:20:30.755673"
         },
         {
           "path": "themes\\One Dark\\props.ini",
@@ -11780,6 +12236,12 @@
           "modified": "2026-08-04T14:23:18"
         },
         {
+          "path": "themes\\One Dark\\spice.ini",
+          "size": 1271,
+          "hash": "829d31c44e2220829c26095715095a88",
+          "modified": "2026-11-04T15:20:30.755673"
+        },
+        {
           "path": "themes\\One Dark\\sql.ini",
           "size": 1561,
           "hash": "09dd5d9269499c214ab37eff3f9a35c2",
@@ -11790,6 +12252,12 @@
           "size": 2167,
           "hash": "ac5acd4ed4021306ecab6d9250a16b8b",
           "modified": "2026-08-04T14:23:18"
+        },
+        {
+          "path": "themes\\One Dark\\tex.ini",
+          "size": 974,
+          "hash": "57c4b416f8c5846f4af72a85674f174d",
+          "modified": "2026-11-04T15:20:30.755673"
         },
         {
           "path": "themes\\One Dark\\txt.ini",
@@ -12350,9 +12818,9 @@
           "modified": "2026-08-11T12:52:05.386127"
         }
       ],
-      "total_files": 558,
-      "total_size": 65193258,
-      "last_updated": "2026-11-06T15:15:50.455277"
+      "total_files": 635,
+      "total_size": 65467957,
+      "last_updated": "2026-12-08T18:14:43.925687"
     },
     "CCleaner": {
       "version": "20261009_172447",
