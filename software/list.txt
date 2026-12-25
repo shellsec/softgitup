@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-14T15:56:16.817478",
+  "generated_at": "2026-12-25T18:10:24.520764",
   "total_software": 21,
-  "total_files": 4374,
-  "total_size": 1882714276,
+  "total_files": 4375,
+  "total_size": 1914344942,
   "software": {
     "WinMemoryCleaner": {
       "version": "20260515_144655",
@@ -85,7 +85,7 @@
       "last_updated": "2026-06-10T16:55:24.069987"
     },
     "system_good": {
-      "version": "20261214_155615",
+      "version": "20261225_181023",
       "files": [
         {
           "path": "AltSnap.exe",
@@ -167,9 +167,9 @@
         },
         {
           "path": "ffrm.exe",
-          "size": 5139456,
-          "hash": "35b043e62ce3b10b8e29d74612bf3c3c",
-          "modified": "2026-12-08T17:41:03.876024"
+          "size": 5175808,
+          "hash": "4b30d7d1baffa8ae0c8a5113b30349bc",
+          "modified": "2026-12-21T14:47:55.134975"
         },
         {
           "path": "frpmgr.exe",
@@ -202,10 +202,10 @@
           "modified": "2019-05-26T19:47:12.643302"
         },
         {
-          "path": "Lastb_soft_version.txt",
-          "size": 192917,
-          "hash": "f44b7a851d12e1208a71768ce0cc57f7",
-          "modified": "2026-12-14T14:49:51.911047"
+          "path": "Lastb_soft_version.md",
+          "size": 193073,
+          "hash": "c60047253a1dff784ed22b9861f9b73c",
+          "modified": "2026-12-25T17:47:19.639430"
         },
         {
           "path": "MediaManage.exe",
@@ -311,9 +311,9 @@
         },
         {
           "path": "typora.7z",
-          "size": 81316232,
-          "hash": "0fed989d1b743be36a84e00a68cb5919",
-          "modified": "2026-06-03T12:09:39.219044"
+          "size": 91108040,
+          "hash": "a021e33bfbca1a2aaf12c300bc2f61dd",
+          "modified": "2026-12-25T17:42:49.950635"
         },
         {
           "path": "UltraSearch.rar",
@@ -323,9 +323,9 @@
         },
         {
           "path": "uniclipboard.exe",
-          "size": 68429946,
-          "hash": "1116f392dd90f4988eefe410495457f1",
-          "modified": "2026-12-14T15:54:55.638972"
+          "size": 65548279,
+          "hash": "314ca2db01aab8afa653c37230e7563a",
+          "modified": "2026-12-25T17:51:08.848569"
         },
         {
           "path": "VirtualDesktopSwitcher.exe",
@@ -347,9 +347,9 @@
         },
         {
           "path": "wbsm.exe",
-          "size": 17077047,
-          "hash": "a1286e9d8d0069f67c679152c722ee75",
-          "modified": "2026-12-03T14:21:48.953573"
+          "size": 20862762,
+          "hash": "fc4c0e7c31f581a78621ae9f0821212b",
+          "modified": "2026-12-25T17:25:37.220718"
         },
         {
           "path": "Win11StartAllBack.zip",
@@ -362,6 +362,12 @@
           "size": 36084408,
           "hash": "18f4d4d1db93441b3c24e0bdbc41faf0",
           "modified": "2026-12-03T15:25:16.862596"
+        },
+        {
+          "path": "WindowsCleaner.exe",
+          "size": 17397560,
+          "hash": "9bb254096937835e3e6730ca414e615a",
+          "modified": "2026-12-21T17:02:20.354695"
         },
         {
           "path": "winShowSecondsInSystemClock.reg",
@@ -400,9 +406,9 @@
           "modified": "2026-12-03T17:21:27.601370"
         }
       ],
-      "total_files": 52,
-      "total_size": 794579262,
-      "last_updated": "2026-12-14T15:56:15.769412"
+      "total_files": 53,
+      "total_size": 822709186,
+      "last_updated": "2026-12-25T18:10:23.308391"
     },
     "notepad++": {
       "version": "20261112_191349",
@@ -24427,18 +24433,18 @@
       "last_updated": "2026-07-13T11:56:50.660623"
     },
     "CrystalDiskInfo": {
-      "version": "20260727_144439",
+      "version": "20261225_181024",
       "files": [
         {
           "path": "CrystalDiskInfo.exe",
-          "size": 2793995,
-          "hash": "5d9f3d98fa3678040d9ad45a9f2a83d7",
-          "modified": "2026-07-27T12:21:30.782942"
+          "size": 6251608,
+          "hash": "2c3ebc68142454d60649495b4a64f003",
+          "modified": "2026-12-25T17:57:48.181158"
         }
       ],
       "total_files": 1,
-      "total_size": 2793995,
-      "last_updated": "2026-07-27T14:44:39.296804"
+      "total_size": 6251608,
+      "last_updated": "2026-12-25T18:10:24.359396"
     },
     "lx-music-desktop": {
       "version": "20261203_153908",
@@ -26403,18 +26409,18 @@
       "last_updated": "2026-11-25T15:15:04.109709"
     },
     "gh-release-fetch": {
-      "version": "20261203_152719",
+      "version": "20261225_181024",
       "files": [
         {
           "path": "GHReleaseFetch.exe",
-          "size": 22395335,
-          "hash": "72b61625e50c03d2ac1f50399e88df8f",
-          "modified": "2026-12-03T15:14:13.581969"
+          "size": 22438464,
+          "hash": "77c89330e36294bacd088cc3946f22ce",
+          "modified": "2026-12-25T17:17:53.294751"
         }
       ],
       "total_files": 1,
-      "total_size": 22395335,
-      "last_updated": "2026-12-03T15:27:19.301097"
+      "total_size": 22438464,
+      "last_updated": "2026-12-25T18:10:24.520764"
     }
   }
 }

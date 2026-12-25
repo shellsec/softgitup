@@ -9,17 +9,17 @@ echo SoftGitUp - 仅生成软件列表
 echo ========================================
 echo.
 
-if exist "%BASE_DIR%\Lastb_soft_version.txt" (
-    echo 正在更新 Lastb_soft_version.txt 到 software\system_good ...
-    copy /Y "%BASE_DIR%\Lastb_soft_version.txt" "%BASE_DIR%\software\system_good\Lastb_soft_version.txt" >nul
+if exist "%BASE_DIR%\Lastb_soft_version.md" (
+    echo 正在更新 Lastb_soft_version.md 到 software\system_good ...
+    copy /Y "%BASE_DIR%\Lastb_soft_version.md" "%BASE_DIR%\software\system_good\Lastb_soft_version.md" >nul
     if %errorlevel% equ 0 (
-        echo [OK] Lastb_soft_version.txt 已更新
+        echo [OK] Lastb_soft_version.md 已更新
     ) else (
-        echo [WARN] 复制 Lastb_soft_version.txt 失败
+        echo [WARN] 复制 Lastb_soft_version.md 失败
     )
     echo.
 ) else (
-    echo [INFO] 根目录未找到 Lastb_soft_version.txt，跳过
+    echo [INFO] 根目录未找到 Lastb_soft_version.md，跳过
     echo.
 )
 

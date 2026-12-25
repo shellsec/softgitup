@@ -184,9 +184,9 @@ https://appx64.com/uestudio https://7xiazai.lanzout.com/b0bwddqab
 想要中文界面、便携免安装、不修改系统
 需要智能提示、类浏览、工程构建等 IDE 功能
 
-Typora(跨平台MarkDown编辑器) v1.13.6 中文破解版
+Typora(跨平台MarkDown编辑器) v1.14.18 中文绿色版 & 安装版
 最新下载 https://www.gndown.com/5529.html
-https://gndown.lanzoub.com/in0jA3puftud
+https://gndown.lanzoue.com/b00eh5pwid
 https://typora.io/releases/all
 Typora是一款主打所见即所得的跨平台 Markdown 编辑器，核心是无缝写作、实时渲染、极简界面，非常适合写笔记、技术文档、博客与论文
 实时预览：Typora 提供实时的预览功能，在编写 Markdown 文档时，可以实时查看渲染后的效果。
@@ -201,15 +201,12 @@ Markdown 扩展支持：Typora 支持一些扩展的 Markdown 语法，如表格
 多平台支持：Typora 可以在 Windows、macOS 和 Linux 等主流操作系统上运行，适用于不同用户群体的需求。
 跨平台同步：Typora 支持通过云存储同步 Markdown 文档，用户可以在不同的设备上无缝切换并编辑。
 https://www.423down.com/15527.html
-https://wwt.lanzouj.com/b03v5h3sd eloq
-typora.7z  自带的1.12.4
+typora.7z  自带的1.14.18 
 
 https://gndown.lanzoub.com/in0jA3puftud
 
 ypora插件。功能增强工具 | Typora插件，用于提升功能的工具
 https://github.com/obgnail/typora_plugin
-
-
 
 替代Typora的开源marktext，测试更加丝滑就是比较大200MB，三端都支持，数据安全
 https://marktext.me/
@@ -297,6 +294,12 @@ DiskGenius-Pro-v6.0.1.1645-x64-Chs
 https://appx64.com/diskgenius
 https://423down.lanzout.com/b0f3u4nyf#292a
 为啥最终放进来，主要拿来恢复误删除文件，很好用
+
+
+垃圾一键清理，非常棒，一键小白30G空间出来了
+https://github.com/darkmatter2048/WindowsCleaner
+Windows Cleaner——专治C盘爆红及各种不服
+
 
 Wise Care 365 Pro (v8.0.6.734) 中文绿色版
 WiseCare365 WiseCare365.7z Wise Care 365 Pro v8.0.6.734 免激活版 策略优化比较好
@@ -952,6 +955,7 @@ git clone --depth 1 https://github.com/gaboolic/rime-frost Rime-frost
    ├── frost/  （词库、lua、dict 等）
    └── ...
    
+
 ❌ 常见错误：解压出 rime-frost\rime-frost\... 两层目录 → 方案不显示
 2.3 启用白霜
 1. 右键小狼毫图标 → 输入法设定
@@ -1010,7 +1014,7 @@ git pull
    • 不登录账号
    • 不上传音频
    • 不启用“AI 云端优化”
-✅ 法律文书 / 代码口述 / 长文写作 都很香
+   ✅ 法律文书 / 代码口述 / 长文写作 都很香
 6. 排错速查
 现象 原因 解决
 小狼毫切过去还是英文 方案没选拼音 F4 → 白霜/雾凇拼音
@@ -3007,9 +3011,9 @@ PC端有显卡就下载ollama即可
    - Ask Image（拍图/选图让模型看）
    • Audio Scribe（本机语音转写/翻译）
    • Prompt Lab（调温度、top-p 等参数）
-坑点：iPhone 12 有用户反馈下不动 E4B，老机型一律先 E2B；长时间生成会发热降速，正常现象。
-路线 B：PocketPal AI（开源、可换任意 GGUF）
-适用：想自己挑量化档位、试 Gemma 3 / 4 以外模型（Qwen、Llama 等）的人。
+   坑点：iPhone 12 有用户反馈下不动 E4B，老机型一律先 E2B；长时间生成会发热降速，正常现象。
+   路线 B：PocketPal AI（开源、可换任意 GGUF）
+   适用：想自己挑量化档位、试 Gemma 3 / 4 以外模型（Qwen、Llama 等）的人。
 1. App Store 搜 PocketPal AI（开源，by LLM Ventures / 社区版），装好打开。
 2. 底部 Models → + / Add Model → Download from Hugging Face。
 3. 搜 Gemma 的 GGUF 仓库，常用：
@@ -3053,5 +3057,4 @@ iPhone 12 及以下 ≤4GB 不建议硬跑，容易 OOM
 • 不想折腾 → AI Edge Gallery APK + Gemma 4 E2B
 • 想换 Qwen/Llama 一起玩 → PocketPal AI
 - 骁龙 8 Gen3 且会调 → MLC Chat 开 NPU 推理最快
-
 
