@@ -37,7 +37,7 @@ For the latest curated software list and notes, see [`Lastb_soft_version.txt`](L
 
 <!-- SOFTWARE_SIZE_START -->
 > 📦 **`software/` size stats** (auto-refreshed by `generate_and_push.bat`):
-> **21** packages, **4,375** files, **1.78 GB** total; generated at 2026-12-25 18:10.
+> **21** packages, **4,375** files, **1.78 GB** total; generated at 2026-12-26 11:51.
 > Top 5 by size: system_good (784.6 MB), PotPlayer (268.9 MB), UltraEdit (202.3 MB), lx-music-desktop (96.2 MB), CCleaner (95.7 MB).
 <!-- SOFTWARE_SIZE_END -->
 
