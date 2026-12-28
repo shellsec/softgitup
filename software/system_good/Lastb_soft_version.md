@@ -250,7 +250,7 @@ https://7-zip.org/download.html
 压缩方法 （M） * LZMA2
 固实数据大小： 固实
 
-解压缩 WinRAR v7.30 Beta1 烈火汉化版 中文注册版
+解压缩 WinRAR v7.30 Beta3 烈火汉化版 中文注册版
 https://appx64.com/winrar
 https://www.423down.com/778.html
 核心特点：汉化界面操作便捷，已注册无功能限制，支持多格式兼容，解压速度快，日常使用适配性高
