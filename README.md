@@ -36,8 +36,8 @@
 
 <!-- SOFTWARE_SIZE_START -->
 > 📦 **software/ 体积统计**（`generate_and_push.bat` 自动刷新）：
-> 共 **21** 款软件、**4,376** 个文件，合计 **1.79 GB**；统计时间 2027-01-01 21:24。
-> 体积 Top5：system_good (785.2 MB)、PotPlayer (268.9 MB)、UltraEdit (202.3 MB)、lx-music-desktop (96.2 MB)、CCleaner (95.7 MB)。
+> 共 **21** 款软件、**4,376** 个文件，合计 **1.79 GB**；统计时间 2027-01-01 21:28。
+> 体积 Top5：system_good (790.5 MB)、PotPlayer (268.9 MB)、UltraEdit (202.3 MB)、lx-music-desktop (96.2 MB)、CCleaner (95.7 MB)。
 <!-- SOFTWARE_SIZE_END -->
 
 **维护者月度快检**：运行 [monthly_sop.bat](soft_page_check/monthly_sop.bat) 检查页面标题变化。

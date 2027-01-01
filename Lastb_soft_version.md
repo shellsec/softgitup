@@ -362,6 +362,9 @@ PC Fresh”削减结束不必要的 Windows 服务，优化启动程序，并解
 一键模式会让你的电脑进入超速状态，一键关闭所有不必要的东西以获得最大速度。 我可以在安全和电动工具模块中找到更多选项和调整。 通过这些工具，用户可以对硬盘进行碎片整理、优化内存使用、分析存储空间以及显示系统信息。
 支持的操作系统：Windows 11、Windows 10、Windows 8.1、Windows 7
 
+cpu-z
+https://www.cpuid.com/
+cpu-z_3.02.1-cn
 
 CrystalDiskInfo 硬盘检测工具 CrystalDiskInfo v9.9.2
 https://www.423down.com/5432.html
